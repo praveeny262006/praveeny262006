@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,50:003B73,100:00D9FF&height=200&section=header&text=PRAVEEN%20Y&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" />
 
-### 👨‍💻 Aspiring Software Developer | Java Developer | AI Enthusiast
+### 👨‍💻 Aspiring Software Developer | Java Developer 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Fresher+%7C+Open+to+Opportunities;Learning+Java+%26+Full+Stack+Development;Building+Projects+with+AI;Turning+Ideas+Into+Digital+Solutions" />
 
@@ -64,7 +64,6 @@ I enjoy learning new technologies, creating practical applications, and solving 
 | Backend | Spring Boot, REST APIs |
 | Frontend | HTML, CSS, JavaScript, React |
 | Database | MySQL, MongoDB |
-| AI & ML | Python, Machine Learning basics |
 | Tools | Git, GitHub, VS Code |
 
 ---
